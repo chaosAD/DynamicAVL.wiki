@@ -1,4 +1,4 @@
-# Test scenario 1
+### Test scenario 1
 
 Initial state
 
