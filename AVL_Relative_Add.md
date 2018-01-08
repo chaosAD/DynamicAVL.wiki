@@ -1,11 +1,11 @@
 Following are the scenarios that change the structure of the tree.<br />
-###Scenario 1 :<br /><br />
+### Scenario 1 :<br /><br />
 ![Scenario 1 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario1.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
-###Scenario 2 :<br /><br />
+### Scenario 2 :<br /><br />
 ![Scenario 2 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario2.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
-###Scenario 3 :<br /><br />
+### Scenario 3 :<br /><br />
 ![Scenario 3 :](https://github.com/dtnking/Dynamic-AVL/blob/master/image/scenario3.svg)<br /><br />
 ______________________________________________________________________________________________________<br /><br />
 ##Scenario 4 :<br /><br />
